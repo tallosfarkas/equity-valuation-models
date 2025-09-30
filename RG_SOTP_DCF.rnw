@@ -1,0 +1,60 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{booktabs}
+
+\title{Gedeon Richter Plc (RICHTER G) -- Valuation Summary}
+\author{Farkas Tallós}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\textbf{Investment Thesis.}  
+Based on my own valuation work, Richter trades close to fair value.  
+My conservative sum-of-the-parts (SOTP) gives a value of \textbf{HUF 10,361 per share} compared with the current market price of \textbf{HUF 10,110}.  
+Cross-checks with two DCF approaches give a wide range, but overall I see limited upside or downside near current levels.
+
+\section*{Approach}
+\textbf{SOTP.}  
+I calculated clean EBIT for each business unit (CNS, WHC, GM, BIO) using gross profit minus operating costs.  
+Conservative EV/EBIT multiples were applied. BIO is set to zero if loss-making.  
+The Formycon stake is included at current market value.  
+Corporate overhead is deducted by capitalizing average central costs.
+
+\textbf{DCF.}  
+I ran two scenarios:  
+1. Fade model using historical return on capital and reinvestment (WACC 8.60\%).  
+2. CAPM plus country risk premium in HUF (WACC 12.87\%).  
+These frame the upside and downside relative to the SOTP.
+
+\section*{Key Inputs}
+- Shares outstanding: 182.9m basic, 182.4m float.  
+- Formycon stake: 1.60m shares, valued at HUF 14,074m.  
+- Multiples: CNS 8x, WHC 7x, GM 6x, BIO 6x (zeroed if EBIT negative).  
+- Central costs capitalized at 8x.  
+- Net debt set to zero (company is in net cash).
+
+\section*{Results}
+\begin{tabular}{l r}
+\toprule
+Metric & Value \\
+\midrule
+Conservative SOTP equity value & HUF 1,894,691m \\
+Value per share (basic) & HUF 10,361 \\
+Value per share (float) & HUF 10,388 \\
+\midrule
+Latest-metric SOTP value & HUF 14,804 per share \\
+Fade-DCF (WACC 8.6\%) & HUF 23,141 per share \\
+CAPM+CRP DCF (WACC 12.9\%) & HUF 6,513 per share \\
+\midrule
+Spot price & HUF 10,110 \\
+\bottomrule
+\end{tabular}
+
+\section*{Conclusion}
+Richter currently trades close to my conservative fair value of about HUF 10,361 per share.  
+The valuation range is wide, but the conservative SOTP already includes the Formycon stake and assumes no value for BIO until profitable.  
+Upside depends on execution in CNS and WHC and on normalization of clawbacks.  
+I view Richter as fairly valued at present levels.
+
+\end{document}
